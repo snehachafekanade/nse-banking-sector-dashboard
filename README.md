@@ -1,4 +1,4 @@
-# NSE Banking Sector Performance Analytics Dashboard
+# 💹NSE Banking Sector Performance Analytics Dashboard
 
 ---
 
@@ -36,18 +36,19 @@ The objective is to analyze the performance of major banking stocks listed on th
 ---
 
 ## Project Structure
-'''bash
+```bash
 NSE-Banking-Sector-Performance-Analytics/
 │
-├─ README.md
-├─ NSE_Banking_Sector_Analytics.pbix        ← Power BI Dashboard
-│
 ├─ dataset/
-│   └─ nse_banking_sector.csv               ← Dataset
+│   └─ nse_banking_sector.csv             
 │
-└─ images/
-    └─ dashboard_preview.jpg                ← Dashboard Screenshot
-'''
+├─ images/
+│   └─ dashboard_preview.jpg               
+│
+├─ NSE_Banking_Sector_Analytics.pbix     
+│
+└─ README.md
+```
 
 ---
 
